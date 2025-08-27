@@ -1,5 +1,5 @@
 import type React from "react"
-import type { Metadata } from "next"
+import type { Metadata, Viewport } from "next"
 import { Comic_Neue } from "next/font/google"
 import "./globals.css"
 
@@ -12,8 +12,14 @@ const comicNeue = Comic_Neue({
 export const metadata: Metadata = {
   title: "Birthday Surprise",
   description: "A special birthday surprise just for you",
-  viewport: "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no",
     generator: 'v0.app'
+}
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 1,
+  userScalable: false,
 }
 
 export default function RootLayout({
